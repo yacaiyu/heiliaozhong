@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yacaiyu.github.io/heiliaozhong/sitemap.xml
